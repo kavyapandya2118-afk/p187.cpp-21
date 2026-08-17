@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main()
+ {
+    float net_salary,gross_salary,allowance,deduction;
+    printf("Enter gross salary:");
+    scanf("%f",&gross_salary);
+    allowance=(gross_salary*0.1);
+    deduction=(gross_salary*0.3);
+    net_salary= gross_salary+allowance-deduction;
+    printf("%.2f\n",net_salary);
+    return 0;
+}
